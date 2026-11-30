@@ -5,7 +5,7 @@ Character: exact, mechanical, candid.
 World: a hardware verification bench, graphite instrument panels and amber signal traces.
 Moments: a wide waveform/evidence stage and a compact repair-attempt rail. The signature is a rectangular proof bracket that always names its horizon and assumptions.
 
-Default dark neutral surfaces #222322/#2d2f2d, primary text #f0f0e9, secondary #c4c6bd, border #8e9389, accent #e6bf76. Light mode uses #f4f5ef/#fcfcf6 with ink #292d27, secondary #535c4e, border #7f8978 and accent #785115. Meaningful outcomes use labelled textures/dashes as well as color. No neon, glow, decorative gradient, repeating bento cards or infinite pulse.
+Default dark neutral surfaces #222322/#2d2f2d, primary text #f0f0e9, secondary #c4c6bd, border #8e9389, accent #e6bf76. Light mode uses #f4f5ef/#fcfcf6 with ink #292d27, secondary #535c4e, border #707b69 and accent #785115. Meaningful outcomes use labelled textures/dashes as well as color. No neon, glow, decorative gradient, repeating bento cards or infinite pulse.
 
 Use Verdana for the interface and Consolas/Courier New for signal values and selective headings. Body18px, labels14–16px, section headings32px, display56px desktop/36px phone. Font scale uses --font-scale; geometry and SVG labels scale together within labelled keyboard-focusable scrollers. Spacing4/8/16/24/32/48/64px. Controls8px, instrument stage12px radius. Reading measure72ch; panels and dropdowns have min-width0 and bounded width. Focus3px solid contrasting outline. At least44px primary targets. No fixed-height text rows or hover-only actions.
 

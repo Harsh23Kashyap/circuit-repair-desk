@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Circuit Repair Desk — fewer bits, more checks</title>
+    <meta
+      name="description"
+      content="Inspect real formal-verification receipts, counterexample-guided repair attempts and a bounded-proof diagnostic inspired by VeriThoughts."
+    />
+    <link rel="icon" href="icon.svg" />
+    <style id="ui-page-styles">
+      @@CSS@@;
+    </style>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#repair">Skip to repair workbench</a>
+    <main id="ui-content">
+      <header class="wrap">
+        <a class="brand" href="#">Circuit Repair Desk</a>
+        <nav aria-label="Main">
+          <a href="#repair">Repair</a><a href="#boundary">Proof boundary</a
+          ><a href="#census">Released pairs</a
+          ><button id="theme" aria-label="Switch to light theme">
+            Light theme
+          </button>
+        </nav>
+      </header>
+      <section class="wrap hero">
+        <div>
+          <p class="eyebrow">A VeriThoughts-inspired study by Harsh Kashyap</p>
+          <h1>Fewer bits.<br />More repair checks.</h1>
+          <p>
+            Minimizing a counterexample did not improve our finite-library
+            repairs. Inspect the inputs, the candidates they leave alive, and
+            the checks that followed.
+          </p>
+          <a class="primary" href="#repair"
+            >Follow a repair <span aria-hidden="true">↘</span></a
+          >
+          <p class="small">
+            24 authored tasks · 4 methods · Actual saved solver runs
+          </p>
+        </div>
+        <figure>
+          <div
+            id="hero-chart"
+            class="chart-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Actual held-out raw and minimized counterexample comparison"
+          ></div>
+          <figcaption>
+            Held-out results from the fixed experiment. A smaller input is not
+            necessarily a more useful repair constraint.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="wrap proof-strip" aria-label="Research scope">
+        <p><strong>291</strong> released circuit pairs</p>
+        <p><strong>365</strong> census solver jobs</p>
+        <p><strong>233</strong> first repair checks</p>
+        <p>Yosys 0.71 · No model generation</p>
+      </section>
+      <section class="wrap section" id="repair" tabindex="-1">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Finite-library repair</p>
+            <h2>What did this witness rule out?</h2>
+          </div>
+          <p>
+            Every task has the same eight expressions and a four-check limit.
+            These are authored, small-domain repairs, not LLM generations.
+          </p>
+        </div>
+        <p id="load-state" role="status">Loading validated evidence…</p>
+        <button id="retry" hidden>Retry loading evidence</button>
+        <div id="application" hidden>
+          <div class="controls">
+            <fieldset>
+              <legend>Operation</legend>
+              <div id="operations" class="operation-grid"></div>
+            </fieldset>
+            <div class="control-row">
+              <fieldset>
+                <legend>Bit width</legend>
+                <div id="widths" class="segments"></div>
+              </fieldset>
+              <label>Repair method<select id="method"></select></label>
+            </div>
+          </div>
+          <div class="instrument">
+            <div class="instrument-top">
+              <h3 id="task-name"></h3>
+              <div class="play-controls">
+                <button id="repair-play">Replay attempts</button
+                ><button id="repair-reset">Reset attempts</button>
+              </div>
+            </div>
+            <p id="repair-play-state" class="small" role="status"></p>
+            <div
+              id="attempts"
+              class="attempt-rail"
+              role="group"
+              aria-label="Select a saved candidate attempt"
+            ></div>
+            <div class="work-grid">
+              <div class="signal-stage">
+                <div
+                  id="candidate-diagram"
+                  class="chart-scroll"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Selected candidate circuit and actual witness values"
+                ></div>
+                <p id="attempt-note"></p>
+                <fieldset>
+                  <legend>Inspect this attempt’s input</legend>
+                  <div id="witness-kinds" class="segments"></div>
+                </fieldset>
+                <div id="witness-values"></div>
+              </div>
+              <div class="candidate-responses">
+                <p class="eyebrow">One input is not a proof</p>
+                <h3 id="survivor-title">Candidate responses</h3>
+                <p id="survivor-note" class="small"></p>
+                <div
+                  id="candidate-table"
+                  class="table-scroll"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Candidate outputs for the selected saved input"
+                ></div>
+              </div>
+            </div>
+            <div id="repair-cost" class="cost-strip"></div>
+            <p id="repair-outcome"></p>
+            <details>
+              <summary>Order, pruning and evidence receipt</summary>
+              <div id="repair-details"></div>
+            </details>
+          </div>
+          <div class="section-head results-head">
+            <div>
+              <p class="eyebrow">12 held-out tasks</p>
+              <h2 id="primary-title"></h2>
+            </div>
+            <p id="primary-note"></p>
+          </div>
+          <div
+            id="repair-chart"
+            class="chart-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="All held-out repair methods and formal checks"
+          ></div>
+          <details>
+            <summary>Read the complete held-out comparison</summary>
+            <div
+              id="repair-summary"
+              class="table-scroll"
+              tabindex="0"
+              role="region"
+              aria-label="Held-out repair counts"
+            ></div>
+          </details>
+        </div>
+      </section>
+      <section class="section boundary-band" id="boundary">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Authored proof-scope diagnostic</p>
+              <h2>A clean prefix has a boundary</h2>
+            </div>
+            <p>
+              Two identical counters disagree only in their output threshold.
+              Compare actual 50-step and 96-step checks.
+            </p>
+          </div>
+          <div
+            id="boundary-controls"
+            class="segments"
+            role="group"
+            aria-label="Select an actual diagnostic run"
+          ></div>
+          <div class="proof-bracket">
+            <p id="boundary-status"></p>
+            <p class="small">
+              Zero initialization · Six-bit counters · Saved evidence
+            </p>
+          </div>
+          <p id="boundary-caption"></p>
+          <div class="wave-controls">
+            <label
+              >BMC step <output id="step-label">1</output
+              ><input
+                id="step"
+                type="range"
+                min="1"
+                max="96"
+                value="1"
+                disabled /></label
+            ><button id="wave-play" disabled>Play saved trace</button
+            ><button id="wave-reset" disabled>Reset trace</button>
+          </div>
+          <p id="wave-state" class="small" role="status"></p>
+          <div
+            id="waveform"
+            class="chart-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Saved VCD clock and output traces; horizontal scrolling on small screens"
+          ></div>
+          <div id="wave-values" class="cost-strip"></div>
+          <p class="small">
+            BMC steps are solver time steps, not physical clock cycles or
+            measured execution time. Moving the cursor does not run a new
+            solver.
+          </p>
+          <details>
+            <summary>
+              The original JSON checker failed; what is verified here?
+            </summary>
+            <p>
+              The longer run’s WaveJSON contains an invalid escape in an
+              internal signal name. The original wrapper classified it as a tool
+              error and the original strict checker failed. Both remain
+              unchanged.
+            </p>
+            <p>
+              A separate, post-run validator reads the already captured VCD and
+              checks state/output/trigger values across all 96 frames. It does
+              not independently reimplement Yosys clock-transition internals.
+              This page uses that supplementary evidence, not a silently
+              repaired original result.
+            </p>
+            <p>
+              <a href="VCD-AMENDMENT.md">Read the validation amendment</a> ·
+              <a href="PROTOCOL-PART3.md">Original fixed diagnostic</a>
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="wrap section" id="census">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The complete released cohort</p>
+            <h2>What did each check establish?</h2>
+          </div>
+          <p>
+            272 bounded passes, 18 inconclusive pairs and one source-guard
+            exclusion. Released labels stay separate from this run’s evidence.
+          </p>
+        </div>
+        <div class="search-row">
+          <label
+            >Search module or row number<input
+              id="search"
+              type="search"
+              placeholder="For example, adder"
+              disabled /></label
+          ><label
+            >Evidence state<select id="status-filter" disabled>
+              <option value="all">All states</option>
+              <option value="bounded_pass">Bounded pass</option>
+              <option value="inconclusive">Inconclusive</option>
+              <option value="unsupported_source">Unsupported source</option>
+            </select></label
+          ><button id="clear-search" disabled>Clear filters</button>
+        </div>
+        <p id="case-count" role="status"></p>
+        <div class="census-grid">
+          <div>
+            <div
+              id="case-list"
+              class="case-list"
+              role="group"
+              aria-label="Select a released circuit pair"
+            ></div>
+            <div class="pager">
+              <button id="previous" disabled>Previous pairs</button
+              ><span id="page-label"></span
+              ><button id="next" disabled>Next pairs</button>
+            </div>
+          </div>
+          <article class="case-detail" aria-labelledby="case-title">
+            <h3 id="case-title">Select a released pair</h3>
+            <div id="case-evidence"></div>
+          </article>
+        </div>
+        <p class="small">
+          Ten seconds per module and a restricted source guard differ from the
+          released driver’s environment and 150-second timeout. Inconclusive is
+          not a failed model prediction. The inspector ties its strong
+          obligation/status control.
+        </p>
+      </section>
+      <section class="wrap section record" id="record">
+        <div>
+          <p class="eyebrow">Research record</p>
+          <h2>All outcomes retained</h2>
+          <p>
+            The protocols were fixed before their respective evaluations.
+            Independent checks reconstruct the solver evidence and exhaustively
+            check the small repair domains. A fresh repair run matches all 24
+            tasks and 96 scientific comparison records.
+          </p>
+        </div>
+        <div>
+          <details>
+            <summary>What this extends</summary>
+            <p>
+              A selected VeriThoughts verification pipeline, with explicit
+              obligation/status reporting, a controlled
+              counterexample-minimization comparison, and an inspection
+              application. This is not a reproduction of the paper’s model
+              training or leaderboard.
+            </p>
+          </details>
+          <details>
+            <summary>Limitations and controls</summary>
+            <p>
+              The repair library and tasks are authored and finite. Width
+              variants share operation families. Extra oracle work is shown; the
+              exhaustive control is strongest on these small domains. A bounded
+              sequential pass is not an unrestricted theorem or proof that a
+              natural-language question is correct.
+            </p>
+            <p>
+              The delayed-divergence example is a separate diagnostic, not a
+              measured benchmark failure. Shared-machine timings are
+              descriptive. The original JSON failure and additive VCD validation
+              remain visible.
+            </p>
+          </details>
+          <details>
+            <summary>Code, protocols and raw receipts</summary>
+            <p>
+              <a href="https://arxiv.org/abs/2505.20302v3"
+                >VeriThoughts paper</a
+              >
+              ·
+              <a href="https://github.com/wilyub/VeriThoughts"
+                >Author artifact</a
+              >
+              ·
+              <a href="https://github.com/Harsh23Kashyap/circuit-repair-desk"
+                >This study’s code and receipts</a
+              >
+            </p>
+            <p>
+              <a href="FINDINGS.md">Complete findings</a> ·
+              <a href="PROTOCOL-PART1.md">Census protocol</a> ·
+              <a href="PROTOCOL-PART2.md">Repair protocol</a>
+            </p>
+          </details>
+        </div>
+      </section>
+      <footer class="wrap">
+        <p>Built by Harsh Kashyap with Codex assistance</p>
+        <p>
+          <a href="QUALITY.md">Quality record</a> ·
+          <a href="THIRD_PARTY_NOTICES.md">Credits</a>
+        </p>
+      </footer>
+    </main>
+    @@EDITOR@@
+  </body>
+</html>
