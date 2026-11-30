@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "benchmark_cases": 291,
+  "solver_jobs": 365,
+  "statuses": {
+    "bounded_pass": 272,
+    "inconclusive": 18,
+    "unsupported_source": 1
+  },
+  "native_exit_acceptances": 272,
+  "imports_producer": false,
+  "scope": "Reconstructs every outcome from retained solver logs and verifies scripts, evidence scope and strong-control equality. Does not independently prove general RTL semantics or reproduce paper-model sampling.",
+  "benchmark_sha256": "b2931bf16c81b83407816182056c323b62129c47ed8fd3c9eea93388f2efd1a2"
+}
