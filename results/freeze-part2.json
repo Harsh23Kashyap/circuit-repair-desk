@@ -1,0 +1,12 @@
+{
+  "recorded": "2026-11-30T08:09:22.842096+00:00",
+  "repair_evaluation_executed": false,
+  "files": {
+    "PROTOCOL-PART2.md": "d0b43864a7ed9d0001a42a10b3474286a45e14aabbdb300d1def049a7477f560",
+    "repair.py": "89576f0baca93769f607805a5f3916ee6b757cf7c9ab36a5e51fb1b660ce8bec",
+    "validate_repair.py": "81ab33218330b07bbefd7bee5985d39b6fbd2a96a90eba1fa37b71e48e34e664",
+    "tests/test_repair.py": "009b018353126007b0dab5087d5c026a4279105d519a3105c7920ce296b9a97c",
+    "formal.py": "e27ba6814636645a4e83d4651b4c41d2ae804bb3c231c38e807367da9740d938",
+    "requirements.lock.txt": "bdc5578d9b035f202b27413810aea5c3a52d761d3b859bef32f2e400c5d48a51"
+  }
+}
