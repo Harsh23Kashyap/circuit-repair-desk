@@ -1,0 +1,13 @@
+{
+  "recorded": "2026-11-30T08:04:26.366453+00:00",
+  "solver_evaluation_executed": false,
+  "files": {
+    "PROTOCOL-PART1.md": "09edc71ed53d2474584e3eff869f2335075b4086ac96d85336158bd7485140f7",
+    "formal.py": "e27ba6814636645a4e83d4651b4c41d2ae804bb3c231c38e807367da9740d938",
+    "benchmark.py": "653f6fc24311bf69037948f5b883c710b3b960252b3e068e570eb40d69cd8f9b",
+    "validate_benchmark.py": "4ed1c8e563ee84abc745660d7f30304ffd313ed3eca1609eb84fcb04d1088efa",
+    "tests/test_formal.py": "f189e461e6756d33db40c355808e278039bb0a6bed84b0cce490b1202d348e7b",
+    "requirements.lock.txt": "bdc5578d9b035f202b27413810aea5c3a52d761d3b859bef32f2e400c5d48a51",
+    "data/benchmark-manifest.json": "2b963699d72382dfab365be0d4952d8f7a9687d63aaec9825dae93d9a7a804f5"
+  }
+}
