@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "fresh_tasks": 24,
+  "fresh_comparisons": 96,
+  "differences": [],
+  "first_result_preserved": true,
+  "first_repair_sha256": "0b882d2ffbe9c4de0573f3a85d0cff6ec3ae2a3bda435979745aad387a050711",
+  "excluded_comparison_fields": [
+    "recorded",
+    "seconds",
+    "log",
+    "log_sha256"
+  ],
+  "scope": "Fresh actual finite-library repair solver runs and independent exhaustive validation. This is not a fresh run of the 291-pair census or model generations."
+}
