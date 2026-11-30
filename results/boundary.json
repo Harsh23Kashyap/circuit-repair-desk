@@ -1,0 +1,28 @@
+{
+  "authored_diagnostic": true,
+  "benchmark_example": false,
+  "width": 6,
+  "thresholds": [
+    31,
+    32
+  ],
+  "initialization": "zero",
+  "rows": [
+    {
+      "horizon": 50,
+      "status": "bounded_pass",
+      "returncode": 0,
+      "log": "50.json.gz",
+      "log_sha256": "60a6dd55e69d58ae0192abe427a851586706f5dc8a4c584e8bb768df62b5d667",
+      "seconds": 1.1450759999988804
+    },
+    {
+      "horizon": 96,
+      "status": "tool_error",
+      "returncode": 1,
+      "log": "96.json.gz",
+      "log_sha256": "023569387f3d72c49eb1ac187965d969edb5ee851d1e2a5a0557beafec4ed1b7",
+      "seconds": 1.5542595830011123
+    }
+  ]
+}

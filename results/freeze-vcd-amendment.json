@@ -1,0 +1,10 @@
+{
+  "recorded": "2026-11-30T08:21:31.462107+00:00",
+  "post_run_additive_validation": true,
+  "unchanged_boundary_sha256": "11110f1dd490e3a990a660f79fd69970758b7c553b170af843548e06a19d86c3",
+  "original_strict_validation_passed": false,
+  "files": {
+    "VCD-AMENDMENT.md": "8cc5297fca21e9303822f4aa81e2dcd7ee502cb15ee695ecf19bad6f711f0de7",
+    "validate_boundary_vcd.py": "e335f56d7b83f400f9202bc68dd3b167fa8f2bf4748a9c012a5010393d3042ef"
+  }
+}

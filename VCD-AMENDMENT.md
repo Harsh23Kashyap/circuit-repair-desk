@@ -1,0 +1,9 @@
+# Additive VCD validation after WaveJSON serialization failure
+
+This is a post-run validation amendment, not a prospective original protocol. It changes no circuit, threshold, horizon, solver command, timing limit, input/result/receipt, first classification or primary repair criterion.
+
+The original strict part3 checker failed. The50-step run has a bounded pass. The96-step run returns a solver FAIL marker and writes both WaveJSON and VCD, but an internal signal name contains an invalid JSON escape. formal.py correctly retains witness_parse_error and no parsed JSON witness, so the original96-step classification is tool_error. The strict validator cannot certify the diagnostic from that malformed JSON and exits1. Its source and original seal remain unchanged. The raw receipt preserves the invalid text and VCD.
+
+The separate validate_boundary_vcd.py reads only the already captured VCD and solver receipt. It checks required signal names/widths, definite binary values, all96frames, equal reference/candidate counter values, exact output predicates, trigger agreement and allowed hold/increment changes. It enumerates all64coupled abstract counter states. It does not independently reimplement clk2fflogic clock-transition internals. Retain the distinction between the raw original tool_error and a supplementary VCD-verified counterexample.
+
+The supplemental checker is bound to the unchanged first boundary-result digest and its own source hash. No solver rerun is used to obtain more favorable data. The website and findings must disclose original strict_validation_passed=false and this amendment whenever using the waveform. Do not describe the original checker as passing or silently relabel the original result. The authored example does not establish any benchmark error rate or unrestricted verifier defect.

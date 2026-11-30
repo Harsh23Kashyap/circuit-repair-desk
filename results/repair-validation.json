@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "tasks": 24,
+  "comparison_rows": 96,
+  "held_out": {
+    "fixed_order": {
+      "solved": 6,
+      "formal_attempts": 41,
+      "oracle_queries": 0
+    },
+    "raw_counterexample": {
+      "solved": 12,
+      "formal_attempts": 30,
+      "oracle_queries": 0
+    },
+    "min_counterexample": {
+      "solved": 11,
+      "formal_attempts": 34,
+      "oracle_queries": 97
+    },
+    "full_truth_control": {
+      "solved": 12,
+      "formal_attempts": 12,
+      "oracle_queries": 2817
+    }
+  },
+  "minimized_formal_attempt_reduction_vs_raw": -0.1333333333333333,
+  "primary_target_met": false,
+  "imports_producer": false,
+  "scope": "Independent complete finite-domain checks, candidate/constraint sequence reconstruction, witness replay and minimization optimality. Authored finite-library repairs, not model generations.",
+  "repair_sha256": "0b882d2ffbe9c4de0573f3a85d0cff6ec3ae2a3bda435979745aad387a050711"
+}

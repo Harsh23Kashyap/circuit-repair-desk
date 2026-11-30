@@ -1,0 +1,896 @@
+{
+  "passed": true,
+  "original_strict_validation_passed": false,
+  "original_statuses_preserved": [
+    "bounded_pass",
+    "tool_error"
+  ],
+  "supplementary_statuses": [
+    "bounded_pass",
+    "counterexample_vcd_verified"
+  ],
+  "observed_boundary_demonstrated": true,
+  "amendment": "VCD-AMENDMENT.md",
+  "solver_rerun": false,
+  "traces": [
+    {
+      "horizon": 96,
+      "frames": [
+        {
+          "vcd_timestamp": 0,
+          "gate.state": 0,
+          "gate_y": 0,
+          "gold.state": 0,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 2,
+          "gate.state": 0,
+          "gate_y": 0,
+          "gold.state": 0,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 3,
+          "gate.state": 0,
+          "gate_y": 0,
+          "gold.state": 0,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 4,
+          "gate.state": 0,
+          "gate_y": 0,
+          "gold.state": 0,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 5,
+          "gate.state": 1,
+          "gate_y": 0,
+          "gold.state": 1,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 6,
+          "gate.state": 1,
+          "gate_y": 0,
+          "gold.state": 1,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 7,
+          "gate.state": 2,
+          "gate_y": 0,
+          "gold.state": 2,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 8,
+          "gate.state": 2,
+          "gate_y": 0,
+          "gold.state": 2,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 9,
+          "gate.state": 3,
+          "gate_y": 0,
+          "gold.state": 3,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 10,
+          "gate.state": 3,
+          "gate_y": 0,
+          "gold.state": 3,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 11,
+          "gate.state": 3,
+          "gate_y": 0,
+          "gold.state": 3,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 12,
+          "gate.state": 4,
+          "gate_y": 0,
+          "gold.state": 4,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 13,
+          "gate.state": 4,
+          "gate_y": 0,
+          "gold.state": 4,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 14,
+          "gate.state": 5,
+          "gate_y": 0,
+          "gold.state": 5,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 15,
+          "gate.state": 5,
+          "gate_y": 0,
+          "gold.state": 5,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 16,
+          "gate.state": 6,
+          "gate_y": 0,
+          "gold.state": 6,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 17,
+          "gate.state": 6,
+          "gate_y": 0,
+          "gold.state": 6,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 18,
+          "gate.state": 7,
+          "gate_y": 0,
+          "gold.state": 7,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 19,
+          "gate.state": 7,
+          "gate_y": 0,
+          "gold.state": 7,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 20,
+          "gate.state": 7,
+          "gate_y": 0,
+          "gold.state": 7,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 21,
+          "gate.state": 8,
+          "gate_y": 0,
+          "gold.state": 8,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 22,
+          "gate.state": 8,
+          "gate_y": 0,
+          "gold.state": 8,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 23,
+          "gate.state": 8,
+          "gate_y": 0,
+          "gold.state": 8,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 24,
+          "gate.state": 9,
+          "gate_y": 0,
+          "gold.state": 9,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 25,
+          "gate.state": 9,
+          "gate_y": 0,
+          "gold.state": 9,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 26,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 27,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 28,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 29,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 30,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 31,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 32,
+          "gate.state": 10,
+          "gate_y": 0,
+          "gold.state": 10,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 33,
+          "gate.state": 11,
+          "gate_y": 0,
+          "gold.state": 11,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 34,
+          "gate.state": 11,
+          "gate_y": 0,
+          "gold.state": 11,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 35,
+          "gate.state": 12,
+          "gate_y": 0,
+          "gold.state": 12,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 36,
+          "gate.state": 12,
+          "gate_y": 0,
+          "gold.state": 12,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 37,
+          "gate.state": 12,
+          "gate_y": 0,
+          "gold.state": 12,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 38,
+          "gate.state": 12,
+          "gate_y": 0,
+          "gold.state": 12,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 39,
+          "gate.state": 12,
+          "gate_y": 0,
+          "gold.state": 12,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 40,
+          "gate.state": 13,
+          "gate_y": 0,
+          "gold.state": 13,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 41,
+          "gate.state": 13,
+          "gate_y": 0,
+          "gold.state": 13,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 42,
+          "gate.state": 13,
+          "gate_y": 0,
+          "gold.state": 13,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 43,
+          "gate.state": 13,
+          "gate_y": 0,
+          "gold.state": 13,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 44,
+          "gate.state": 14,
+          "gate_y": 0,
+          "gold.state": 14,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 45,
+          "gate.state": 14,
+          "gate_y": 0,
+          "gold.state": 14,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 46,
+          "gate.state": 15,
+          "gate_y": 0,
+          "gold.state": 15,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 47,
+          "gate.state": 15,
+          "gate_y": 0,
+          "gold.state": 15,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 48,
+          "gate.state": 16,
+          "gate_y": 0,
+          "gold.state": 16,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 49,
+          "gate.state": 16,
+          "gate_y": 0,
+          "gold.state": 16,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 50,
+          "gate.state": 16,
+          "gate_y": 0,
+          "gold.state": 16,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 51,
+          "gate.state": 16,
+          "gate_y": 0,
+          "gold.state": 16,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 52,
+          "gate.state": 17,
+          "gate_y": 0,
+          "gold.state": 17,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 53,
+          "gate.state": 17,
+          "gate_y": 0,
+          "gold.state": 17,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 54,
+          "gate.state": 17,
+          "gate_y": 0,
+          "gold.state": 17,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 55,
+          "gate.state": 18,
+          "gate_y": 0,
+          "gold.state": 18,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 56,
+          "gate.state": 18,
+          "gate_y": 0,
+          "gold.state": 18,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 57,
+          "gate.state": 19,
+          "gate_y": 0,
+          "gold.state": 19,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 58,
+          "gate.state": 19,
+          "gate_y": 0,
+          "gold.state": 19,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 59,
+          "gate.state": 19,
+          "gate_y": 0,
+          "gold.state": 19,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 60,
+          "gate.state": 20,
+          "gate_y": 0,
+          "gold.state": 20,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 61,
+          "gate.state": 20,
+          "gate_y": 0,
+          "gold.state": 20,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 62,
+          "gate.state": 20,
+          "gate_y": 0,
+          "gold.state": 20,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 63,
+          "gate.state": 20,
+          "gate_y": 0,
+          "gold.state": 20,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 64,
+          "gate.state": 20,
+          "gate_y": 0,
+          "gold.state": 20,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 65,
+          "gate.state": 21,
+          "gate_y": 0,
+          "gold.state": 21,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 66,
+          "gate.state": 21,
+          "gate_y": 0,
+          "gold.state": 21,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 67,
+          "gate.state": 22,
+          "gate_y": 0,
+          "gold.state": 22,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 68,
+          "gate.state": 22,
+          "gate_y": 0,
+          "gold.state": 22,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 69,
+          "gate.state": 22,
+          "gate_y": 0,
+          "gold.state": 22,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 70,
+          "gate.state": 22,
+          "gate_y": 0,
+          "gold.state": 22,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 71,
+          "gate.state": 22,
+          "gate_y": 0,
+          "gold.state": 22,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 72,
+          "gate.state": 23,
+          "gate_y": 0,
+          "gold.state": 23,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 73,
+          "gate.state": 23,
+          "gate_y": 0,
+          "gold.state": 23,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 74,
+          "gate.state": 24,
+          "gate_y": 0,
+          "gold.state": 24,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 75,
+          "gate.state": 24,
+          "gate_y": 0,
+          "gold.state": 24,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 76,
+          "gate.state": 24,
+          "gate_y": 0,
+          "gold.state": 24,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 77,
+          "gate.state": 24,
+          "gate_y": 0,
+          "gold.state": 24,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 78,
+          "gate.state": 25,
+          "gate_y": 0,
+          "gold.state": 25,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 79,
+          "gate.state": 25,
+          "gate_y": 0,
+          "gold.state": 25,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 80,
+          "gate.state": 26,
+          "gate_y": 0,
+          "gold.state": 26,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 81,
+          "gate.state": 26,
+          "gate_y": 0,
+          "gold.state": 26,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 82,
+          "gate.state": 26,
+          "gate_y": 0,
+          "gold.state": 26,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 83,
+          "gate.state": 27,
+          "gate_y": 0,
+          "gold.state": 27,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 84,
+          "gate.state": 27,
+          "gate_y": 0,
+          "gold.state": 27,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 85,
+          "gate.state": 27,
+          "gate_y": 0,
+          "gold.state": 27,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 86,
+          "gate.state": 28,
+          "gate_y": 0,
+          "gold.state": 28,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 87,
+          "gate.state": 28,
+          "gate_y": 0,
+          "gold.state": 28,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 88,
+          "gate.state": 29,
+          "gate_y": 0,
+          "gold.state": 29,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 89,
+          "gate.state": 29,
+          "gate_y": 0,
+          "gold.state": 29,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 90,
+          "gate.state": 29,
+          "gate_y": 0,
+          "gold.state": 29,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 91,
+          "gate.state": 29,
+          "gate_y": 0,
+          "gold.state": 29,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 92,
+          "gate.state": 29,
+          "gate_y": 0,
+          "gold.state": 29,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 93,
+          "gate.state": 29,
+          "gate_y": 0,
+          "gold.state": 29,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 94,
+          "gate.state": 30,
+          "gate_y": 0,
+          "gold.state": 30,
+          "gold_y": 0,
+          "in_clk": 1,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 95,
+          "gate.state": 30,
+          "gate_y": 0,
+          "gold.state": 30,
+          "gold_y": 0,
+          "in_clk": 0,
+          "trigger": 0
+        },
+        {
+          "vcd_timestamp": 96,
+          "gate.state": 31,
+          "gate_y": 0,
+          "gold.state": 31,
+          "gold_y": 1,
+          "in_clk": 1,
+          "trigger": 1
+        }
+      ],
+      "differing_steps": [
+        96
+      ]
+    }
+  ],
+  "independent_counter_states": 64,
+  "distinguishing_counter_states": [
+    31,
+    32
+  ],
+  "scope": "Post-run additive VCD validation after an invalid WaveJSON escape. Replays required state/output/trigger values and allowed counter changes; does not independently reproduce clk2fflogic clock-transition internals. Original circuits, runs, statuses and strict checker remain unchanged.",
+  "boundary_sha256": "11110f1dd490e3a990a660f79fd69970758b7c553b170af843548e06a19d86c3"
+}
