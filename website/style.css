@@ -769,3 +769,8 @@ body { overflow-wrap: anywhere; }
 .instrument-top > *, .play-controls, .wave-controls > * { min-width: 0; max-width: 100%; }
 
 .wave-controls input[type="range"] { width: calc(100% - 2px); }
+
+#hero-chart {
+  aspect-ratio: 510 / 260;
+  min-height: 260px;
+}

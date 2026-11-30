@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
           node-version: '24'
-      - name: Verify source, frozen experiment and fresh filesystem replay
+      - name: Verify frozen inputs and retained solver evidence
         run: |
           python -m unittest discover -s tests -v
           python scripts/check_preserved.py

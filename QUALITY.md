@@ -1,6 +1,6 @@
 # Interface quality record
 
-Status: local interface audit in progress; not yet published.
+Status: first publication verified; follow-up reserves the chart space identified by the first performance report.
 
 The site projects 291 released-pair records, 96 repair comparisons and the separately validated VCD trace. `website/check_projection.py` independently checks every copied scientific field and recomputes the displayed candidate arithmetic. All three scientific input seals and the additive amendment seal remain unchanged.
 
@@ -14,4 +14,8 @@ Additional native checks cover finite waveform playback/pause/reset, original/mi
 
 The first declared-palette check found the light border against the soft surface at 2.91:1. The border is now #707b69. A fresh calculation passes all 30 declared text/background pairs at 4.5:1 and all six line/background pairs at 3:1. This does not claim a complete pixel audit of native controls or all SVG compositions. Links remain underlined.
 
-Pending: final hosted native checks, exact-head CI/hosting verification and first official mobile/desktop performance reports. No publication or performance score is claimed here yet.
+The first public head, 807028ae91e57ff87a8e4184569a1e98e12759f9, passed GitHub build/deploy run 46385017042. All 12 local, Pages-artifact and hosted file bodies matched exactly, including custom 404 behavior. Hosted checks additionally exercised all four method choices, width and operation changes, pagination, pair selection, and inconclusive filtering.
+
+The first official PageSpeed report, `rvtxk9zz9n1rraa6b7lbp6`, scored 100 for performance, accessibility, best practices and SEO on mobile and desktop. Mobile FCP/LCP were 0.9 seconds, TBT 0 ms and CLS 0. Desktop FCP/LCP were 0.3 seconds, TBT 0 ms and CLS 0.022. It has no CrUX field data. The report attributes 0.021 of the desktop shift to the hero figure; this follow-up reserves chart space. The original report is retained rather than replaced with a later score.
+
+Native accessibility-tree and keyboard checks support the reported controls; a complete spoken VoiceOver session and independent task-usability study have not been conducted. Zero automated violations or a Lighthouse 100 is not an accessibility certification. Final revision delivery checks and any follow-up measurement are recorded separately.
