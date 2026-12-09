@@ -37,4 +37,4 @@ Read the scripts before executing them. Dataset downloads use the exact pinned p
 
 See [FINDINGS.md](FINDINGS.md) for results and limits, the three `PROTOCOL-PART*.md` files for fixed designs, and [QUALITY.md](QUALITY.md) for the interface audit and publication state.
 
-Built by Harsh Kashyap with Codex assistance. Source and benchmark credits are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Built by Harsh Kashyap. Source and benchmark credits are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
