@@ -1,8 +1,8 @@
 # Circuit Repair Desk
 
-A small formal-verification workbench inspired by VeriThoughts. It combines an actual census of the 291 released circuit pairs, a controlled finite-library repair experiment, and an authored diagnostic of bounded proof scope.
+This repository contains a finite circuit-repair study and a browser workbench for inspecting its evidence. It includes a census of 291 released circuit pairs, an authored finite-library repair experiment, and a separate bounded diagnostic of proof scope.
 
-The repair hypothesis did not hold: on 12 held-out tasks, minimized witnesses used 34 formal checks and solved 11 tasks, versus 30 checks and 12 solved for raw witnesses. The extra minimization oracle work is retained. This is not a reproduction of model training or the paper's leaderboard.
+On the 12 held-out tasks, minimized witnesses took 34 formal checks and solved 11 tasks. Raw witnesses took 30 checks and solved 12. The extra minimization work remains in the results. This study does not reproduce the paper's training or leaderboard evaluation.
 
 The browser replays saved evidence. It does not execute Yosys or synthesize new repairs.
 

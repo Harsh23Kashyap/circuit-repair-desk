@@ -19,3 +19,10 @@ The first public head, 807028ae91e57ff87a8e4184569a1e98e12759f9, passed GitHub b
 The first official PageSpeed report, `rvtxk9zz9n1rraa6b7lbp6`, scored 100 for performance, accessibility, best practices and SEO on mobile and desktop. Mobile FCP/LCP were 0.9 seconds, TBT 0 ms and CLS 0. Desktop FCP/LCP were 0.3 seconds, TBT 0 ms and CLS 0.022. It has no CrUX field data. The report attributes 0.021 of the desktop shift to the hero figure; this follow-up reserves chart space. The original report is retained rather than replaced with a later score.
 
 Native accessibility-tree and keyboard checks support the reported controls; a complete spoken VoiceOver session and independent task-usability study have not been conducted. Zero automated violations or a Lighthouse 100 is not an accessibility certification. Final revision delivery checks and any follow-up measurement are recorded separately.
+
+
+## Copy and interface review · 30 December 2026
+
+The README and the page opening now state the held-out comparison directly. The census summary says that the inspector and the obligation/status control report the same evidence state. Tool-credit language was removed from the findings and from the build-time copy helper. Scientific descriptions of authored tasks, the finite repair library, and the study limits remain because they define what the evidence means.
+
+The existing native interaction, keyboard, reduced-motion, responsive, contrast, and performance records were retained. This follow-up changed copy and publication checks only. It did not rerun Yosys or alter the three sealed evidence sets. A fresh browser task run, a spoken VoiceOver review, and a new PageSpeed measurement remain outstanding.

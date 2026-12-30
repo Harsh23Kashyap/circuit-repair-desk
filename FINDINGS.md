@@ -43,4 +43,4 @@ The measured browser projection includes all 291 census rows / 365 jobs,24 repai
 
 Circuit Repair Desk will let a reader explore proof scope, replay saved signal values, compare repair attempts and inspect which candidates a witness rules out. A replay does not execute a new solver, generate a model response or certify arbitrary uploaded code. UI/native audit, publication, hosted performance and the private outreach draft remain completion gates.
 
-The entire 16-page paper, nine figures and selected 179-line evaluator were read. Unrelated training/generation code is excluded. The source clone and paper remain private; an independently written wrapper, pinned input manifest, own task definitions and retained outputs are the reproducible research artifacts. Codex assisted implementation and documentation.
+The entire 16-page paper, nine figures and selected 179-line evaluator were read. Unrelated training/generation code is excluded. The source clone and paper remain private. The reproducible artifacts are an independently written wrapper, a pinned input manifest, task definitions, and retained outputs.

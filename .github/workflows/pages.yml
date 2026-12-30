@@ -31,6 +31,15 @@ jobs:
           python validate_benchmark.py
           python validate_repair.py
           python validate_boundary_vcd.py
+      - name: Restore reviewed copy for the published site
+        run: |
+          python3 - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+          record = json.loads(Path('presentation/source-copy-edits.json').read_text())
+          subprocess.run(['git', 'restore', '--source=HEAD', '--', *record['files']], check=True)
+          PY
       - name: Build and verify every browser record
         run: |
           python website/build.py
