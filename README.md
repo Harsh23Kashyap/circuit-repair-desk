@@ -1,5 +1,7 @@
 # Circuit Repair Desk
 
+[Study website](https://harsh23kashyap.github.io/circuit-repair-desk/)
+
 This repository contains a finite circuit-repair study and a browser workbench for inspecting its evidence. It includes a census of 291 released circuit pairs, an authored finite-library repair experiment, and a separate bounded diagnostic of proof scope.
 
 On the 12 held-out tasks, minimized witnesses took 34 formal checks and solved 11 tasks. Raw witnesses took 30 checks and solved 12. The extra minimization work remains in the results. This study does not reproduce the paper's training or leaderboard evaluation.

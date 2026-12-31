@@ -4,7 +4,9 @@
   "files": {
     "README.md": {
       "before": "ab5574f30a2f361b0f91274e6a6b41e2f996edb6c5507d6282ec521908a8eb6d",
-      "after": "808046f8184a46d996a8b493ed61eac36c515335484383f581feb7d4e0311696"
+      "after": "ae038eed24589f10cd5be8eabba14f8cb8a2d60e1cf7563057dea3935a9e9b06",
+      "website_navigation": "[Study website](https://harsh23kashyap.github.io/circuit-repair-desk/)",
+      "before_navigation": "808046f8184a46d996a8b493ed61eac36c515335484383f581feb7d4e0311696"
     },
     "FINDINGS.md": {
       "before": "82b3aedbe49aadb3909e7d0085ebdb583f6b711ae084b56f8f56e8ee68f59311",
